@@ -19,7 +19,7 @@ let taches = [
 ];
 
 function ligneTache(t) {
-    return `
+    return ` 
     <li class="item-content" data-id="${t.id}">
         <div class="item-media"> 
             <label class="checkbox">
